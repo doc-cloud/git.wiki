@@ -1,6 +1,6 @@
 git pushed to commit in other branch to by 'git push --force'
 
-1d6352b HEAD@{0}: commit: RetryHttpGet util added.
+1d6352b HEAD@{0}: commit: RetryHttpGet util added.  
 13695cc HEAD@{1}: checkout: moving from master to dev.pleasantgoat
 05a53e0 HEAD@{2}: pull: Fast-forward
 de929b1 HEAD@{3}: checkout: moving from dev.pleasantgoat to master
