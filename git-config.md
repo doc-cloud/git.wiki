@@ -1,5 +1,7 @@
-git config --local user.mail ""
-git config --local user.name ""
+```bash
+git config --local user.mail "Linkerist@163.com"
+git config --local user.name "ZiChen Qian"
+```
 
 改了一次不行，不知道为什么
 
