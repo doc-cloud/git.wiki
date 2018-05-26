@@ -1,5 +1,5 @@
 ```bash
-$ git config --local user.mail "Linkerist@163.com"
+$ git config --local user.email "Linkerist@163.com"
 $ git config --local user.name "Linkerist"
 ```
 
